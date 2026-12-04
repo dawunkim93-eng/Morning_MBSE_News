@@ -1,0 +1,53 @@
+{
+  "report_date": "2026-12-04",
+  "report_date_kr": "2026년 12월 4일",
+  "window_start_kst": "2026-12-03",
+  "window_end_kst": "2026-12-04",
+  "generated_at": "2026-12-04T10:50:50",
+  "news": [
+    {
+      "title": "MBSynergy: MBSE Strategy and Optimization",
+      "url": "https://sei.cmu.edu/annual-reviews/mission-ready-research-2026/mbsynergy-mbse-strategy-and-optimization/",
+      "date": "Wed, 04 Nov 2026 15:59:00 GMT",
+      "source": "news",
+      "category": "Research",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "MBSynergy: MBSE Strategy and Optimization",
+      "url": "https://sei.cmu.edu/annual-reviews/mission-ready-research-2026/mbsynergy-mbse-strategy-and-optimization/",
+      "date": "Wed, 04 Nov 2026 15:59:00 GMT",
+      "source": "news",
+      "category": "Research",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "INCOSE SysML v2 Exchange!",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNel9IazU4LWF6TTlLTGNFd3lxc2plamtpTG5mTDJtczJVUTJPTXpxMTVKWVRIdXJqeFZtaVBlbFZBS1NMbUFZcG1FSDBuSXVISUtzWG03Mk1wZHA5YXZBcGhoV3E2dE11QzdQQlh5dVBsMVkxaG8tWDU4ZkN3NXpqODdWWVM4Q3BaWUtINUpJOS00OV93bF9jdQ?oc=5",
+      "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "source": "news",
+      "category": "SysML",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    }
+  ],
+  "papers": [
+    {
+      "title": "Arrayset Revisited",
+      "url": "http://arxiv.org/abs/2612.05746v1",
+      "date": "2026-12-03",
+      "authors": "David Hardin",
+      "source": "arxiv",
+      "category": "Tool",
+      "score": 10,
+      "abstract": "Rust has gained significant popularity as a modern, type-safe, memory-safe, and formally analyzable programming language.  We also see potential for Rust as  a High-Level Synthesis (HLS) language, providing hardware/software co-assurance for critical systems, and have crafted a Rust subset for this purpose inspired by Russinoff's Restricted Algorithmic C (RAC), a language we have imaginatively named Restricted Algorithmic Rust (RAR).  In this paper, we revisit an array-backed set (technically, a multiset) data structure, suitable for hardware implementation and previously implemented using a number of formal and semi-formal tools.  We describe a revised implementation of the RAR arrayset, which has allowed us to prove full functional correctness for arbitrary-sized backing arrays in ACL2.  We compare and contrast the ACL2 formalization to that accomplished in Verus, an SMT-based verification tool employing requires/ensures annotations.  Verus is used in various development efforts at Amazon Web Services, and has been integrated into the INSPECTA Model-Based Systems Engineering toolchain for the DARPA PROVERS program.  On the PROVERS effort, we have adopted a hybrid approach, in which Verus establishes basic correctness properties, and an interactive theorem prover such as ACL2 is employed as needed to discharge more difficult theorems.  We also report on progress toward hardware synthesis capability for the INSPECTA toolchain, allowing engineers to allocate verified system functionality to either hardware or software, and to revisit those  allocations as differing product variants are developed from the same basic system model.",
+      "summary": "• 요약 생략 (API 키 없음)",
+      "is_today": true
+    }
+  ]
+}

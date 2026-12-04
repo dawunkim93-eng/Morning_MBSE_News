@@ -378,3 +378,4 @@ https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWVkFYQk5MMGxmWVBKTkRodDhLSW9
 https://bioengineer.org/logistics-driven-systems-engineering-framework-boosts-cross-belt-parcel-sorter-throughput/
 https://www.techbriefs.com/component/content/article/56391-doc-10072
 https://www.techbriefs.com/component/content/article/56391-doc-10072
+http://arxiv.org/abs/2612.05746v1
