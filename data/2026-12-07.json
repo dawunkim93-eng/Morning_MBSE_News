@@ -1,0 +1,73 @@
+{
+  "report_date": "2026-12-07",
+  "report_date_kr": "2026년 12월 7일",
+  "window_start_kst": "2026-12-06",
+  "window_end_kst": "2026-12-07",
+  "generated_at": "2026-12-07T02:56:01",
+  "news": [
+    {
+      "title": "Community Contributions",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VVWNKNWlJR2RaMlFoNXBoM0NwNDdDYi1qQnhCOUhSR1JtNzlvd3NSLUtxX0phT1ZMd3J0Y3cxdFFsTDRuaHR5RHZiMHVCTEdQMUtMa2UtOHZURHM?oc=5",
+      "date": "Sat, 05 Dec 2026 23:17:22 GMT",
+      "source": "news",
+      "category": "Research",
+      "score": 0,
+      "summary": "• 요약 생략 (API 키 없음)",
+      "is_today": true
+    },
+    {
+      "title": "Electromagnetic Spectrum and Electronic Warfare (EW) Systems Engineer Job Opening in New Jersey",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQjFpMWJSQUdTYkJPbTBzOUpXcEo2eWt2bG5rQTdBRlQ0X0MtUU5penI2ekFkUFp1Z2xLUDlmZ3lmTmpoUDB4RU1fVmRyVC03LVlBRmhfckhwRml4akYzOXZtcUFEOUNRWGd2Ri1ycEZFNnhuYWJiRmZXZURBX25EQ3p3OFFzWnhZTHN3X2ZQWnU1TGkzUFpHcnplYlBiVHkzU2w2aWFUS1ZQWHBD?oc=5",
+      "date": "Sun, 06 Dec 2026 11:40:49 GMT",
+      "source": "news",
+      "category": "Research",
+      "score": 0,
+      "summary": "• 요약 생략 (API 키 없음)",
+      "is_today": true
+    },
+    {
+      "title": "INCOSE SysML v2 Exchange!",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNel9IazU4LWF6TTlLTGNFd3lxc2plamtpTG5mTDJtczJVUTJPTXpxMTVKWVRIdXJqeFZtaVBlbFZBS1NMbUFZcG1FSDBuSXVISUtzWG03Mk1wZHA5YXZBcGhoV3E2dE11QzdQQlh5dVBsMVkxaG8tWDU4ZkN3NXpqODdWWVM4Q3BaWUtINUpJOS00OV93bF9jdQ?oc=5",
+      "date": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "source": "news",
+      "category": "SysML",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "October SysML v2 Exchange",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SNDY1QjB3b1RLR1RNX1JjeUdLOXJEbVI2WjFBampGVm1tRVV5N2hnbkYtdWNnVFpUSFlyajJHZ3NUZGUtVEE1cE5ZZ0tVVTJnaDJyaHRZOElBeFhGa1ZVdGVuenBLdw?oc=5",
+      "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "source": "news",
+      "category": "SysML",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "A Practical Guide to SysML: The Systems Modeling Language",
+      "url": "https://www.globalspec.com/reference/73685/203279/a-practical-guide-to-sysml-the-systems-modeling-language",
+      "date": "Tue, 20 Oct 2026 17:00:00 GMT",
+      "source": "news",
+      "category": "SysML",
+      "score": 8,
+      "summary": "",
+      "is_today": false
+    }
+  ],
+  "papers": [
+    {
+      "title": "Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models",
+      "url": "http://arxiv.org/abs/2611.35189v1",
+      "date": "2026-11-25",
+      "authors": "Laura Jones-Wilson, Fatma Karagoz, Maximilian Vierlboeck, Thomas Boyer-Chammard, Vinod Gehlot, Håvard Grip",
+      "source": "arxiv",
+      "category": "SysML",
+      "score": 10,
+      "abstract": "This paper explores a case study of the use of behavioral modeling in a mode commander for aerial flight of a Sample Recovery Helicopter (SRH) mission concept that was designed to retrieve and deliver sample tubes to the Sample Retrieval Lander (SRL) as a part of the planned Mars Sample Return (MSR) mission. In particular, we describe the application of model-based systems engineering with executable system modeling for describing the behavior of the Aerial Mode Commander of the helicopter. Descriptive and behavioral models are used in this context to: 1) provide consistency and tighter integration between flight system description and flight software implementation, 2) enable early detection of any unexpected/undesired behavior by tracking the system states for different mission scenarios, 3) qualify the comprehensiveness of the behavioral descriptions via simulations. The execution of the system model enabled the dynamic evaluation of the system behavior, qualification of mode commander design, and validation of scenarios and test cases. Formal methods are leveraged to represent the system and validate its behavior by visualizing and simulating different mission scenarios and test cases. Interactions between aerial mode commanders are explicitly defined using SysML, which provides rigor and flexibility to adequately capture the level of detail needed to reduce ambiguities in design, ultimately leading to a more consistent and reliable system. Model patterns are constructed to address specific flight computer interactions and fault behaviors. Early validation of system behavior offered resources for a streamlined transition from design to implementation, leading to more robust and efficient flight software that performs as expected across various mission scenarios.",
+      "summary": "• 요약 생략 (API 키 없음)",
+      "is_today": false
+    }
+  ]
+}
