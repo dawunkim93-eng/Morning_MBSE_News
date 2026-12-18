@@ -1,0 +1,40 @@
+{
+  "report_date": "2026-12-18",
+  "report_date_kr": "2026년 12월 18일",
+  "window_start_kst": "2026-12-17",
+  "window_end_kst": "2026-12-18",
+  "generated_at": "2026-12-18T01:03:16",
+  "news": [
+    {
+      "title": "INCOSE Latam Chapter: Webinar 27 – From Use Cases to Hardware and Software: End-to-End MBSE in E/E Architectures – LatAm Chapter",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZDVLZTQwMmFlUXlfZjVGZ0lfY0trbTB3bjU1R3VFa2ZtR1N1YUVVQ2lTeTF5LUU1ZFJOSUdTZU05OWNiejIxYjh1NVFlTU9ELXZ6TVVsWHd2Uy1nVV83ajhRdUxaNGI2RHZKdVRicEhWS0R5WVFwNGZjYS1JTnYtb19QWFQ5X3l2dVRQN0t3X0h2N3BqVVhZNjFKcUs0X3RmQ1ZsdDlyZjdwNUp1UGQ5NEhYS2Q0S1J6V08xN0t2WjJTS0ROZEsxUGpQbWRGY2dzcG1hTm8tUQ?oc=5",
+      "date": "Wed, 09 Dec 2026 21:06:59 GMT",
+      "source": "news",
+      "category": "Tool",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "Systems Engineering in Healthcare Conference - INCOSE - SEHC 2027",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zanJqNHpUUVZTclNUakJBdkhyTGRYR0NMZ1dZV1NkLU1MR2dfWXpqWGNpaFl2Z0RGSFFaUGZOdnl6NXlrUHJTV1VpbEhDOUFUOGtVM09qbEFOQQ?oc=5",
+      "date": "Fri, 27 Nov 2026 04:19:42 GMT",
+      "source": "news",
+      "category": "Standard",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "October SysML v2 Exchange",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SNDY1QjB3b1RLR1RNX1JjeUdLOXJEbVI2WjFBampGVm1tRVV5N2hnbkYtdWNnVFpUSFlyajJHZ3NUZGUtVEE1cE5ZZ0tVVTJnaDJyaHRZOElBeFhGa1ZVdGVuenBLdw?oc=5",
+      "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "source": "news",
+      "category": "SysML",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    }
+  ],
+  "papers": []
+}
