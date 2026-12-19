@@ -1,0 +1,53 @@
+{
+  "report_date": "2026-12-19",
+  "report_date_kr": "2026년 12월 19일",
+  "window_start_kst": "2026-12-18",
+  "window_end_kst": "2026-12-19",
+  "generated_at": "2026-12-19T00:56:43",
+  "news": [
+    {
+      "title": "INCOSE Latam Chapter: Webinar 27 – From Use Cases to Hardware and Software: End-to-End MBSE in E/E Architectures – LatAm Chapter",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZDVLZTQwMmFlUXlfZjVGZ0lfY0trbTB3bjU1R3VFa2ZtR1N1YUVVQ2lTeTF5LUU1ZFJOSUdTZU05OWNiejIxYjh1NVFlTU9ELXZ6TVVsWHd2Uy1nVV83ajhRdUxaNGI2RHZKdVRicEhWS0R5WVFwNGZjYS1JTnYtb19QWFQ5X3l2dVRQN0t3X0h2N3BqVVhZNjFKcUs0X3RmQ1ZsdDlyZjdwNUp1UGQ5NEhYS2Q0S1J6V08xN0t2WjJTS0ROZEsxUGpQbWRGY2dzcG1hTm8tUQ?oc=5",
+      "date": "Wed, 09 Dec 2026 21:06:59 GMT",
+      "source": "news",
+      "category": "Tool",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "Systems Engineering in Healthcare Conference - INCOSE - SEHC 2027",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zanJqNHpUUVZTclNUakJBdkhyTGRYR0NMZ1dZV1NkLU1MR2dfWXpqWGNpaFl2Z0RGSFFaUGZOdnl6NXlrUHJTV1VpbEhDOUFUOGtVM09qbEFOQQ?oc=5",
+      "date": "Fri, 27 Nov 2026 04:19:42 GMT",
+      "source": "news",
+      "category": "Standard",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "October SysML v2 Exchange",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SNDY1QjB3b1RLR1RNX1JjeUdLOXJEbVI2WjFBampGVm1tRVV5N2hnbkYtdWNnVFpUSFlyajJHZ3NUZGUtVEE1cE5ZZ0tVVTJnaDJyaHRZOElBeFhGa1ZVdGVuenBLdw?oc=5",
+      "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "source": "news",
+      "category": "SysML",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    }
+  ],
+  "papers": [
+    {
+      "title": "Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models",
+      "url": "http://arxiv.org/abs/2611.35189v1",
+      "date": "2026-11-25",
+      "authors": "Laura Jones-Wilson, Fatma Karagoz, Maximilian Vierlboeck, Thomas Boyer-Chammard, Vinod Gehlot, Håvard Grip",
+      "source": "arxiv",
+      "category": "SysML",
+      "score": 10,
+      "abstract": "This paper explores a case study of the use of behavioral modeling in a mode commander for aerial flight of a Sample Recovery Helicopter (SRH) mission concept that was designed to retrieve and deliver sample tubes to the Sample Retrieval Lander (SRL) as a part of the planned Mars Sample Return (MSR) mission. In particular, we describe the application of model-based systems engineering with executable system modeling for describing the behavior of the Aerial Mode Commander of the helicopter. Descriptive and behavioral models are used in this context to: 1) provide consistency and tighter integration between flight system description and flight software implementation, 2) enable early detection of any unexpected/undesired behavior by tracking the system states for different mission scenarios, 3) qualify the comprehensiveness of the behavioral descriptions via simulations. The execution of the system model enabled the dynamic evaluation of the system behavior, qualification of mode commander design, and validation of scenarios and test cases. Formal methods are leveraged to represent the system and validate its behavior by visualizing and simulating different mission scenarios and test cases. Interactions between aerial mode commanders are explicitly defined using SysML, which provides rigor and flexibility to adequately capture the level of detail needed to reduce ambiguities in design, ultimately leading to a more consistent and reliable system. Model patterns are constructed to address specific flight computer interactions and fault behaviors. Early validation of system behavior offered resources for a streamlined transition from design to implementation, leading to more robust and efficient flight software that performs as expected across various mission scenarios.",
+      "summary": "• 요약 생략 (API 키 없음)",
+      "is_today": false
+    }
+  ]
+}
