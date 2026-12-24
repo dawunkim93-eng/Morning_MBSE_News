@@ -1,0 +1,50 @@
+{
+  "report_date": "2026-12-24",
+  "report_date_kr": "2026년 12월 24일",
+  "window_start_kst": "2026-12-23",
+  "window_end_kst": "2026-12-24",
+  "generated_at": "2026-12-24T02:01:10",
+  "news": [
+    {
+      "title": "New INCOSE Podcast: Rethinking Engineering & Decision-Making with Dr. Alejandro Salado",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd01feF82NnhYTktiaXNyTmtKMEZUZGJZY0FCNGlGV01LN2doN05kdjI5SlZyY0htUTNrOTJLSW9RbFFXWHp2NXlQUWo0X2VoTGdoaUtPXzV4WDJacko0RC1tNDVab1RsRS0zTWZpV2E2T015ODgxOGU2MzJpbkNiVXc1WHVtMDltbG5WcVA5d2lTeVJkalBsNTkzVmVLalo4ZEdDbG5zcnNiNFVrRnhSWQ?oc=5",
+      "date": "Tue, 22 Dec 2026 22:47:53 GMT",
+      "source": "news",
+      "category": "Standard",
+      "score": 6,
+      "summary": "• 요약 생략 (API 키 없음)",
+      "is_today": true
+    },
+    {
+      "title": "Systems Engineering in Healthcare Conference - INCOSE - SEHC 2027",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zanJqNHpUUVZTclNUakJBdkhyTGRYR0NMZ1dZV1NkLU1MR2dfWXpqWGNpaFl2Z0RGSFFaUGZOdnl6NXlrUHJTV1VpbEhDOUFUOGtVM09qbEFOQQ?oc=5",
+      "date": "Fri, 27 Nov 2026 04:19:42 GMT",
+      "source": "news",
+      "category": "Standard",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "October SysML v2 Exchange",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SNDY1QjB3b1RLR1RNX1JjeUdLOXJEbVI2WjFBampGVm1tRVV5N2hnbkYtdWNnVFpUSFlyajJHZ3NUZGUtVEE1cE5ZZ0tVVTJnaDJyaHRZOElBeFhGa1ZVdGVuenBLdw?oc=5",
+      "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "source": "news",
+      "category": "SysML",
+      "score": 10,
+      "summary": "",
+      "is_today": false
+    },
+    {
+      "title": "A Practical Guide to SysML: The Systems Modeling Language",
+      "url": "https://www.globalspec.com/reference/73685/203279/a-practical-guide-to-sysml-the-systems-modeling-language",
+      "date": "Tue, 20 Oct 2026 17:00:00 GMT",
+      "source": "news",
+      "category": "SysML",
+      "score": 8,
+      "summary": "",
+      "is_today": false
+    }
+  ],
+  "papers": []
+}
